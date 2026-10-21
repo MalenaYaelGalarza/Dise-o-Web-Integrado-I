@@ -1,0 +1,39 @@
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.card {
+    padding: 1.5rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgb(15 23 42 / 8%);
+    font-family: Arial, sans-serif;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgb(15 23 42 / 14%);
+}
+
+.card h3 {
+    margin: 0 0 1rem;
+    color: #1e293b;
+    font-family:cursive;
+    font-size: 1.25rem;
+}
+
+
+.aprobados{
+    color: green;
+}
+.desaprobados{
+    color: red;
+}
