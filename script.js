@@ -14,3 +14,9 @@ for (let i = 1; i <= 15; i++) {
   htmlPracticos += `<a href="practicos/Tp${i}/${archivo}" class="boton">Práctico ${i}</a>`;
 }
 contPracticos.innerHTML = htmlPracticos;
+
+let htmlEjercicios = "";
+for (let i = 1; i <= 4; i++) {
+  htmlEjercicios += `<a href="ejercicios/Ejercicio${i}/index.html" class="boton">Ejercicio ${i}</a>`;
+}
+contEjercicios.innerHTML = htmlEjercicios;
