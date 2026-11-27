@@ -1,0 +1,105 @@
+:root {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #172033;
+    background: #f3f5f9;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.principal {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 24px;
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 48px 0;
+}
+
+.card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e6e9f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgb(23 32 51 / 7%);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgb(23 32 51 / 12%);
+}
+
+.card__imagen {
+    display: block;
+    width: 100%;
+    aspect-ratio: 400 / 260;
+    object-fit: cover;
+    background: #e9edf5;
+}
+
+.card__contenido {
+    padding: 20px;
+}
+
+.card__categoria {
+    margin: 0 0 8px;
+    color: #69758b;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.card__titulo {
+    min-height: 2.8em;
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.4;
+}
+
+.card__precio {
+    margin: 16px 0;
+    color: #2458d3;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.card__estado {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.disponible {
+    color: #187044;
+    background: #e8f7ef;
+}
+
+.agotado {
+    color: #a33b43;
+    background: #fdecee;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
